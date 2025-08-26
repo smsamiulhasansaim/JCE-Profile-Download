@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jami Construction & Engineering - প্রোফাইল ডাউনলোড</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', 'Nirmala UI', 'Vrinda', sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f8f9fa 0%, #e9ecef 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            color: #333;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.12);
+            width: 100%;
+            max-width: 700px;
+            padding: 50px 40px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .header {
+            margin-bottom: 35px;
+        }
+        
+        .logo {
+            width: 100px;
+            height: 100px;
+            margin: 0 auto 25px;
+            background: linear-gradient(135deg, #2c3e50 0%, #4ca1af 100%);
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 40px;
+            font-weight: bold;
+            box-shadow: 0 8px 20px rgba(76, 161, 175, 0.3);
+        }
+        
+        h1 {
+            color: #2c3e50;
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        
+        .company-name {
+            color: #4ca1af;
+            font-weight: 800;
+            font-size: 28px;
+            margin-bottom: 10px;
+            display: block;
+        }
+        
+        p {
+            color: #555;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            font-size: 17px;
+        }
+        
+        .message-box {
+            background-color: #f8f9fa;
+            border-left: 5px solid #4ca1af;
+            padding: 25px;
+            margin: 35px 0;
+            text-align: center;
+            border-radius: 8px;
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .message-box p {
+            margin-bottom: 0;
+            color: #2c3e50;
+            font-weight: 600;
+            font-size: 20px;
+        }
+        
+        .message-icon {
+            font-size: 24px;
+            margin-right: 10px;
+            color: #4ca1af;
+        }
+        
+        .animation-container {
+            margin: 40px 0;
+            position: relative;
+            height: 120px;
+        }
+        
+        .construction-icon {
+            font-size: 60px;
+            color: #4ca1af;
+            margin-bottom: 20px;
+            animation: bounce 2s infinite;
+        }
+        
+        .gear {
+            position: absolute;
+            animation: rotate 4s linear infinite;
+            color: #2c3e50;
+            opacity: 0.8;
+        }
+        
+        .gear-large {
+            top: 0;
+            left: 25%;
+            font-size: 50px;
+        }
+        
+        .gear-medium {
+            top: 10px;
+            right: 25%;
+            font-size: 40px;
+            animation-direction: reverse;
+            animation-duration: 5s;
+            color: #4ca1af;
+        }
+        
+        .gear-small {
+            bottom: 0;
+            left: 40%;
+            font-size: 30px;
+            animation-duration: 3s;
+            color: #2c3e50;
+        }
+        
+        @keyframes rotate {
+            100% {
+                transform: rotate(360deg);
+            }
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {
+                transform: translateY(0);
+            }
+            40% {
+                transform: translateY(-20px);
+            }
+            60% {
+                transform: translateY(-10px);
+            }
+        }
+        
+        .progress-container {
+            width: 100%;
+            height: 8px;
+            background-color: #e9ecef;
+            border-radius: 4px;
+            margin: 30px 0;
+            overflow: hidden;
+        }
+        
+        .progress-bar {
+            height: 100%;
+            width: 0%;
+            background: linear-gradient(90deg, #2c3e50 0%, #4ca1af 100%);
+            border-radius: 4px;
+            animation: progress 3s ease-in-out infinite;
+        }
+        
+        @keyframes progress {
+            0% { width: 0%; }
+            50% { width: 70%; }
+            100% { width: 100%; }
+        }
+        
+        .contact {
+            margin-top: 40px;
+            font-size: 16px;
+            color: #6c757d;
+            border-top: 1px solid #e9ecef;
+            padding-top: 25px;
+        }
+        
+        .contact a {
+            color: #4ca1af;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        
+        .footer {
+            margin-top: 25px;
+            color: #6c757d;
+            font-size: 14px;
+        }
+        
+        @media (max-width: 768px) {
+            .container {
+                padding: 30px 20px;
+            }
+            
+            h1 {
+                font-size: 26px;
+            }
+            
+            .company-name {
+                font-size: 22px;
+            }
+            
+            .message-box p {
+                font-size: 18px;
+            }
+            
+            .construction-icon {
+                font-size: 45px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">JCE</div>
+            <h1>কোম্পানির প্রোফাইল ডাউনলোড</h1>
+            <span class="company-name">Jami Construction & Engineering</span>
+            <p>আমাদের কোম্পানির বিস্তারিত তথ্য এবং পরিষেবাসমূহ ডাউনলোড করুন</p>
+        </div>
+        
+        <div class="animation-container">
+            <i class="fas fa-hard-hat construction-icon"></i>
+            <i class="fas fa-cog gear gear-large"></i>
+            <i class="fas fa-cog gear gear-medium"></i>
+            <i class="fas fa-cog gear gear-small"></i>
+        </div>
+        
+        <div class="progress-container">
+            <div class="progress-bar"></div>
+        </div>
+        
+        <div class="message-box">
+            <p><i class="fas fa-info-circle message-icon"></i>আপনার আগ্রহের জন্য ধন্যবাদ। এই মুহূর্তে আমাদের এই সার্ভিসটি ডেভেলপমেন্ট পর্যায়ে আছে। শীঘ্রই আমরা এই সুবিধা চালু করতে চলেছি।</p>
+        </div>
+        
+        <div class="contact">
+            <p>আরও তথ্যের জন্য যোগাযোগ করুন: <a href="mailto:info@jamiconstruction.com">info@jamibd.com</a></p>
+            <p>ফোন: +880192440077</p>
+        </div>
+        
+        <div class="footer">
+            <p>কপিরাইট © ২০২৫ Jami Construction & Engineering. সকল তথ্য সংরক্ষন।</p>
+        </div>
+    </div>
+
+    <script>
+        // পৃষ্ঠা লোড হওয়ার সময় অ্যানিমেশন শুরু হবে
+        document.addEventListener('DOMContentLoaded', function() {
+            const container = document.querySelector('.container');
+            container.style.opacity = 0;
+            
+            // ফেড ইন অ্যানিমেশন
+            setTimeout(() => {
+                container.style.transition = 'opacity 1s ease';
+                container.style.opacity = 1;
+            }, 300);
+        });
+    </script>
+</body>
+</html>
